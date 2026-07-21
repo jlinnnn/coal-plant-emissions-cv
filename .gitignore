@@ -1,0 +1,29 @@
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Data & model artifacts (not committed — pulled at runtime)
+data/
+images/
+models/
+*.ckpt
+*.npy
+*.tif
+*.tiff
+
+# Experiment tracking
+.aim/
+aim/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
